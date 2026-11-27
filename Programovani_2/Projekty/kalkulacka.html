@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHistory | Kalkulačka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>TECHHISTORY</h1>
+    <p>Historie technologií, hardwaru a videoher</p>
+</header>
+<nav>
+<a href="index.html">Úvod</a>
+<a href="pocitace.html">Počítače</a>
+<a href="mobily.html">Mobily</a>
+<a href="hry.html">Hry a AI</a>
+<a href="kalkulacka.html" class="aktivni">Kalkulačka</a>
+</nav>
+<main>
+<section class="uvod">
+    <span id="stit">PROJEKT PROGRAMOVÁNÍ 2</span>
+    <h2>Kalkulačka kombinace CPU + GPU</h2>
+</section>
+<section><h2>Je tato kombinace procesoru a grafiky dobrá?</h2><p>Vyber komponenty a klikni na tlačítko. JavaScript vypíše orientační doporučení pro hraní.</p><form onsubmit="porovnejSestavu(); return false;">
+<p><label for="cpu">Procesor (CPU):</label><br><select id="cpu"><option value="12400">Intel Core i5-12400F</option><option value="5600">AMD Ryzen 5 5600</option><option value="14600">Intel Core i5-14600K</option><option value="7800">AMD Ryzen 7 7800X3D</option></select></p>
+<p><label for="gpu">Grafická karta (GPU):</label><br><select id="gpu"><option value="3060">NVIDIA GeForce RTX 3060</option><option value="4070">NVIDIA GeForce RTX 4070 SUPER</option><option value="7800">AMD Radeon RX 7800 XT</option></select></p>
+<p>Na jakém monitoru chceš hrát?</p><label><input type="radio" name="pouziti" value="1080" checked>1080p / Full HD</label><label><input type="radio" name="pouziti" value="1440">1440p / QHD</label><br>
+<label><input type="checkbox" id="upozorneni" checked>Upozornit na další komponenty</label><br>
+<button type="submit">Vyhodnotit kombinaci</button>
+</form><p id="vysledek" class="vysledek">Výsledek se zobrazí zde.</p><p class="poznamka">Nejde o měření FPS ani záruku kompatibility. Je to školní orientační pomůcka na několika vybraných kombinacích. Přesné výsledky závisí na hře, nastavení, paměti, základní desce a zdroji.</p></section>
+<section><h2>Co ověřit před nákupem?</h2><table><tr><th colspan="2">Kontrolní seznam sestavy</th></tr><tr><th>Část PC</th><th>Na co si dát pozor</th></tr><tr><td>Základní deska</td><td>Socket a BIOS musí podporovat zvolený procesor</td></tr><tr><td>Zdroj</td><td>Dostatečný výkon a správné napájecí konektory GPU</td></tr><tr><td>Skříň</td><td>Délka grafické karty a rozměr chladiče</td></tr><tr><td>RAM</td><td>DDR4 nebo DDR5 podle desky, dostatečná kapacita</td></tr></table></section>
+</main>
+<footer>
+    <p>TechHistory – školní projekt • 2026</p>
+    <p>Textové zdroje: <a href="https://www.computerhistory.org/timeline/">Computer History Museum</a>, <a href="https://cs.wikipedia.org/">Wikipedie</a>, <a href="https://rosebud.ai/">Rosebud AI</a></p>
+    <p>Fotografie jsou odkázány na Wikimedia Commons; autorství a licenci najdeš pod každým obrázkem.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

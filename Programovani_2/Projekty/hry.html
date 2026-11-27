@@ -1,61 +1,216 @@
+
 <!DOCTYPE html>
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechHistory – Historie videoher</title>
+    <title>TechHistory | Hry a AI</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="hlavicka">
-            <a class="logo" href="index.html"><span>TH</span> TechHistory</a>
-            <p>Historie technologií na jednom místě</p>
+
+<header>
+    <h1>TECHHISTORY</h1>
+    <p>Historie technologií, hardwaru a videoher</p>
+</header>
+
+<nav>
+    <a href="index.html">Úvod</a>
+    <a href="pocitace.html">Počítače</a>
+    <a href="mobily.html">Mobily</a>
+    <a href="hry.html" class="aktivni">Hry a AI</a>
+    <a href="kalkulacka.html">Kalkulačka</a>
+</nav>
+
+<main>
+
+    <section class="uvod">
+        <span id="stit">PROJEKT PROGRAMOVÁNÍ 2</span>
+        <h2>Od Pongu k hrám tvořeným pomocí AI</h2>
+        <p>Vývoj videoher od jednoduchých arkádových automatů až po moderní 3D hry a umělou inteligenci.</p>
+    </section>
+
+    <section>
+        <h2>Jak se vyvíjely videohry?</h2>
+        <p>Od jednoduchých arkádových automatů přes 2D konzolové hry k 3D světům, online hraní a dnešní pomoci AI.</p>
+
+        <div class="karty">
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Computerspielemuseum-pong.jpg?width=850" alt="Pong">
+                    <figcaption>
+                        Pong –
+                        <a href="https://commons.wikimedia.org/wiki/File:Computerspielemuseum-pong.jpg" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>1972 – <a href="https://cs.wikipedia.org/wiki/Pong" target="_blank">Pong</a></h3>
+                <p>Atari vytvořilo jednoduchý tenis pro dva hráče. Jedna z prvních opravdu úspěšných arkádových her.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Space%20Invader%20Cabinet.jpg?width=850" alt="Space Invaders">
+                    <figcaption>
+                        Space Invaders –
+                        <a href="https://commons.wikimedia.org/wiki/File:Space_Invader_Cabinet.jpg" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>1978 – <a href="https://cs.wikipedia.org/wiki/Space_Invaders" target="_blank">Space Invaders</a></h3>
+                <p>Vesmírná střílečka, ve které hráč brání Zemi proti řadám vetřelců.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo-Entertainment-System-NES-Console-FL.jpg?width=850" alt="Nintendo NES">
+                    <figcaption>
+                        Nintendo NES –
+                        <a href="https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Console-FL.jpg" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>1985 – <a href="https://cs.wikipedia.org/wiki/Super_Mario_Bros." target="_blank">Super Mario Bros.</a></h3>
+                <p>Plošinovka pro NES, která pomohla proslavit domácí herní konzole.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doom%20classic%20box%20art.png?width=850" alt="Doom">
+                    <figcaption>
+                        Doom –
+                        <a href="https://commons.wikimedia.org/wiki/File:Doom_classic_box_art.png" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>1993 – <a href="https://cs.wikipedia.org/wiki/Doom" target="_blank">Doom</a></h3>
+                <p>Jedna z nejvýznamnějších akčních stříleček na PC. Výrazně ovlivnila vývoj žánru FPS.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/PlayStationConsole.jpg?width=850" alt="PlayStation">
+                    <figcaption>
+                        PlayStation –
+                        <a href="https://commons.wikimedia.org/wiki/File:PlayStationConsole.jpg" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>1994 – <a href="https://cs.wikipedia.org/wiki/PlayStation" target="_blank">PlayStation</a></h3>
+                <p>První konzole Sony přinesla hry na CD a pomohla popularizovat 3D grafiku.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Grand-theft-auto-3.png?width=850" alt="GTA III">
+                    <figcaption>
+                        GTA III –
+                        <a href="https://commons.wikimedia.org/wiki/File:Grand-theft-auto-3.png" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>2001 – <a href="https://cs.wikipedia.org/wiki/Grand_Theft_Auto_III" target="_blank">Grand Theft Auto III</a></h3>
+                <p>Hra s otevřeným 3D světem, ve kterém se hráč může volně pohybovat po městě.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Minecraft%20Classic%20screenshot.jpg?width=850" alt="Minecraft">
+                    <figcaption>
+                        Minecraft –
+                        <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Classic_screenshot.jpg" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>2011 – <a href="https://cs.wikipedia.org/wiki/Minecraft" target="_blank">Minecraft</a></h3>
+                <p>Oficiální vydání hry, ve které hráči staví vlastní světy z bloků a mohou prozkoumávat okolí.</p>
+            </article>
+
+            <article class="karta">
+                <figure class="fotka">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite%20at%20E3%202018%20%2842719678112%29.jpg?width=850" alt="Fortnite">
+                    <figcaption>
+                        Fortnite –
+                        <a href="https://commons.wikimedia.org/wiki/File:Fortnite_at_E3_2018_(42719678112).jpg" target="_blank">Wikimedia Commons / autor a licence</a>
+                    </figcaption>
+                </figure>
+
+                <h3>2017 – <a href="https://cs.wikipedia.org/wiki/Fortnite" target="_blank">Fortnite Battle Royale</a></h3>
+                <p>Online hra s velkým počtem hráčů, pravidelnými aktualizacemi a novými sezónami.</p>
+            </article>
+
         </div>
-    </header>
+    </section>
 
-    <nav>
-        <a href="index.html">Úvod</a>
-<a href="pocitace.html">Počítače</a>
-<a href="mobily.html">Mobily</a>
-<a href="hry.html" class="aktivni">Videohry</a>
-<a href="budoucnost.html">Budoucnost</a>
-    </nav>
+    <section>
+        <h2>Interaktivní časová osa her</h2>
+        <p>Klikni na rok a pomocí JavaScriptu se zobrazí historická událost.</p>
 
-    <main>
-        <section class="hero"><div class="stitky">HISTORIE VIDEOHER</div><h1>Od dvou čárek k obrovským 3D světům</h1><p>Hry byly kdysi jednoduchým experimentem na obrazovce. Dnes zahrnují filmové příběhy, soutěžní online hraní i vlastní světy vytvořené hráči.</p></section>
-  <div class="fakta"><div class="fakt"><strong>1972</strong><span>Pong</span></div><div class="fakt"><strong>1983</strong><span>Famicom v Japonsku</span></div><div class="fakt"><strong>1994</strong><span>první PlayStation</span></div><div class="fakt"><strong>2001</strong><span>první Xbox</span></div></div>
-  <section>
-<h2>Pong: dvě pálky a jeden míček</h2>
-<div class="dva"><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pong.png?width=960" alt="Obrazovka hry Pong" onerror="this.onerror=null;this.src='obrazky/hra.svg';"><figcaption>Pong / Wikimedia Commons</figcaption></figure><div><h3>1972 – Atari</h3><p><strong>Pong</strong> patří mezi první opravdu populární komerční videohry. Pravidla byla jednoduchá: dva hráči odráželi míček mezi pálkami a snažili se, aby soupeř minul.</p><p>Úspěch Pongu ukázal, že videohry nemusí být pouze univerzitním experimentem. Mohou se stát zábavou v hernách, domácnostech a později na osobních počítačích.</p></div></div>
-</section>
-  <section>
-<h2>Konzole, které změnily hraní</h2>
-<div class="textove-karty"><div class="panel"><h3>1983/1985 – Nintendo</h3><p>Famicom se objevil v Japonsku v roce 1983; v Severní Americe přišla jeho verze Nintendo Entertainment System v roce 1985. Proslavila ji například hra Super Mario Bros.</p></div><div class="panel"><h3>1994 – Sony PlayStation</h3><p>První PlayStation se začal prodávat v Japonsku v prosinci 1994. Hry na CD a rostoucí využití 3D grafiky pomohly přivést herní konzole k širšímu publiku.</p></div><div class="panel"><h3>2001 – Microsoft Xbox</h3><p>Microsoft představil první Xbox. Výraznou startovní hrou bylo Halo: Combat Evolved, které se stalo důležitou značkou konzolového hraní.</p></div></div>
-</section>
-  <section>
-<h2>Jak vypadal první PlayStation?</h2>
-<div class="dva"><figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/PlayStation-SCPH-1000-with-Controller.jpg?width=960" alt="Původní konzole Sony PlayStation" onerror="this.onerror=null;this.src='obrazky/hra.svg';"><figcaption>Původní PlayStation / Wikimedia Commons</figcaption></figure><div><h3>CD místo cartridgí</h3><p>První PlayStation využíval optické disky CD. Na jeden disk se vešlo více dat než na řadu tehdejších herních cartridgí. Vývojáři mohli používat delší zvukové stopy, videosekvence a rozsáhlejší herní světy.</p><p>Významné byly také hry jako Gran Turismo, Metal Gear Solid a Final Fantasy VII. Pomohly ukázat, že videohra může nabídnout složitý příběh nebo simulaci řízení auta.</p></div></div>
-</section>
-  <section>
-<h2>Vývoj grafiky a technologií</h2>
-<div class="tabulka"><table><tr><th>Období</th><th>Typická grafika</th><th>Příklady</th></tr><tr><td>70. léta</td><td>Jednoduché tvary</td><td>Pong</td></tr><tr><td>80. léta</td><td>2D sprite a pixel art</td><td>Super Mario Bros.</td></tr><tr><td>90. léta</td><td>Rané 3D modely a polygonová grafika</td><td>Tomb Raider</td></tr><tr><td>2000–2010</td><td>Detailnější textury a fyzika</td><td>Half-Life 2</td></tr><tr><td>Současnost</td><td>Pokročilé osvětlení a ray tracing</td><td>Moderní 3D hry</td></tr></table></div>
-</section>
-  <section>
-<h2>Herní engine: jak vzniká hra?</h2>
-<p>Herní engine poskytuje nástroje pro zobrazení grafiky, přehrávání zvuků, fyzikální simulace a ovládání postav. Vývojáři nemusí všechny tyto části programovat úplně od začátku.</p><p>Mezi známé enginy patří <strong>Unreal Engine</strong>, <strong>Unity</strong> a <strong>Godot</strong>. V Unreal Enginu lze vytvářet rozsáhlé 3D projekty, zatímco Godot je oblíbený i při tvorbě menších her.</p><p><strong>Zajímavost:</strong> Většina moderních her kombinuje modely, animace, skripty, zvuky, mapy a testování. Samotný grafický engine je jen jedna část celého vývoje.</p>
-</section>
-  
-    </main>
-
-    <footer>
-        <div class="paticka">
-            <p><strong>TechHistory</strong> · Projekt do Programování 2 · 2026</p>
-            <p>Zdroje: <a href="https://www.computerhistory.org/timeline/" target="_blank">Computer History Museum</a>, <a href="https://home.cern/science/computing/the-birth-of-the-web" target="_blank">CERN</a>, <a href="https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/" target="_blank">Apple</a>, <a href="https://commons.wikimedia.org/" target="_blank">Wikimedia Commons</a>.</p>
-            <p>Historické fotografie se načítají z internetu. V případě nedostupnosti se zobrazí místní ilustrace.</p>
+        <div class="roky">
+            <button onclick="zobrazRok(1972)">1972</button>
+            <button onclick="zobrazRok(1978)">1978</button>
+            <button onclick="zobrazRok(1985)">1985</button>
+            <button onclick="zobrazRok(1993)">1993</button>
+            <button onclick="zobrazRok(1994)">1994</button>
+            <button onclick="zobrazRok(2001)">2001</button>
+            <button onclick="zobrazRok(2011)">2011</button>
+            <button onclick="zobrazRok(2017)">2017</button>
+            <button onclick="zobrazRok(2026)">2026</button>
         </div>
-    </footer>
 
-    <script src="script.js"></script>
+        <p class="vysledek" id="udalost">Vyber rok.</p>
+    </section>
+
+    <section>
+        <h2>2026: Vibe coding a AI ve vývoji her</h2>
+
+        <p>
+            <strong>Vibe coding</strong> znamená, že člověk popíše, co chce vytvořit,
+            a umělá inteligence mu pomáhá napsat část kódu.
+            Výsledek je ale nutné testovat a opravovat.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://rosebud.ai/ai-game-creator" target="_blank">Rosebud AI</a>
+                – vytváření jednoduchých 2D a 3D her z textového zadání.
+            </li>
+            <li>
+                <a href="https://labs.google/" target="_blank">Google Labs</a>
+                – experimentální AI nástroje.
+            </li>
+            <li>
+                <a href="https://www.unrealengine.com/" target="_blank">Unreal Engine</a>
+                – herní engine, ve kterém lze využívat různé AI asistenty.
+            </li>
+        </ul>
+
+        <p>
+            <strong>Příklad zadání:</strong>
+            „Vytvoř jednoduchou 2D hru, kde hráč sbírá mince a vyhýbá se překážkám.“
+        </p>
+
+        <p class="poznamka">
+            AI není náhradou za celý vývoj her.
+            U větších her jsou stále důležité programování, grafika, zvuk a testování.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>TechHistory – školní projekt • 2026</p>
+    <p>
+        Zdroje:
+        <a href="https://www.computerhistory.org/timeline/">Computer History Museum</a>,
+        <a href="https://cs.wikipedia.org/">Wikipedie</a>,
+        <a href="https://rosebud.ai/">Rosebud AI</a>
+    </p>
+    <p>Fotografie: Wikimedia Commons. Informace o autorech a licencích jsou pod obrázky.</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>

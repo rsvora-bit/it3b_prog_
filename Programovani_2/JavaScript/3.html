@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Řetězce</title>
+</head>
+<body>
+    <h1 onmouseover="serad()">Řetězce</h1>
+
+    <form>
+        <input type="text" id="prvni" placeholder="První řetězec">
+        <input type="text" id="druhy" placeholder="Druhý řetězec">
+    </form>
+
+    <script>
+        function serad() {
+            let a = document.getElementById("prvni");
+            let b = document.getElementById("druhy");
+
+            if (a.value.localeCompare(b.value, "cs") > 0) {
+                let pomocna = a.value;
+                a.value = b.value;
+                b.value = pomocna;
+            }
+        }
+    </script>
+</body>
+</html>
